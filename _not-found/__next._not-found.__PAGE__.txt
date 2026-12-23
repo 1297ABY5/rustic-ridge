@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/rustic-ridge/_next/static/chunks/0bqchqodyh0dx.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+b:I[97367,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+13:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"wrap py-20","children":[["$","p",null,{"className":"kicker","children":"404"}],["$","h1",null,{"className":"serif mt-2 text-4xl","children":"That page is not in the catalog"}],["$","p",null,{"className":"mt-4 max-w-xl text-muted","children":"The 10 live toolkits and comparison pages are linked from the homepage and the compare hub."}],["$","div",null,{"className":"mt-6 flex gap-3","children":[["$","$La",null,{"href":"/","className":"btn btn-primary","children":"Back to home"}],["$","$La",null,{"href":"/compare","className":"btn btn-secondary","children":"Open comparisons"}]]}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Rustic Ridge — One-time business toolkits"}],["$","meta","1",{"name":"description","content":"One-time business operating systems and financial toolkits"}],["$","meta","2",{"name":"application-name","content":"Rustic Ridge"}],["$","link","3",{"rel":"icon","href":"/rustic-ridge/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","4",{"rel":"icon","href":"/rustic-ridge/icon.svg?icon.05_8tqdaacfwd.svg","sizes":"any","type":"image/svg+xml"}],["$","$L13","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$8"}},"u":"$@15","b":"wpxgOS6p-AmUA8v4_juFz"}
+d:null
+15:true
+8:300
+8:C
+6:"$undefined"
+14:"$undefined"
+e:"$undefined"
