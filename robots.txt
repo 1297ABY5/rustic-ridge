@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://1297aby5.github.io/rustic-ridge/sitemap.xml
