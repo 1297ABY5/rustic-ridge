@@ -1,0 +1,35 @@
+name: Restore binary assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - '_deploy/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode binary assets and clean scaffolding
+        run: |
+          if [ -f _deploy/binaries.tar.gz.b64 ]; then
+            base64 -d _deploy/binaries.tar.gz.b64 > /tmp/binaries.tar.gz
+            tar -xzvf /tmp/binaries.tar.gz -C .
+          fi
+          rm -rf _deploy _test
+          git rm -q --ignore-unmatch README.md || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then echo "nothing to commit"; else git commit -m "Restore binary assets (fonts, icons, og image) and remove deploy scaffolding"; git push; fi
+      - name: Enable GitHub Pages from main /
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/pages || true
+          gh api -X POST repos/${{ github.repository }}/pages -f build_type=legacy -f 'source[branch]=main' -f 'source[path]=/' || echo "enable pages failed"
+          gh api repos/${{ github.repository }}/pages || true
